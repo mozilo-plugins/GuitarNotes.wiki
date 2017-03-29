@@ -34,6 +34,7 @@ Mit dem Typ _tab_ kann ein Gitarren-Tab mithilfe einer spezifischen Syntax einge
     - q = Viertel Note
     - e = Achtel Note
     - s = Sechzehntel Note
+
 Noten werden durch Leerzeichen getrennt, Takte durch Zeilenumbruch. Außerdem kann für jeden Takt ein Akkord definiert werden, indem an das Zeilenende ein Gedankenstrich gesetzt wird, gefolgt von der Akkordbezeichnung. 
 
     {GuitarNotes|pluck|<syntax>}
@@ -44,6 +45,7 @@ Mit dem Typ _pluck_ kann ein Gitarrenanschlag mithilfe einer spezifischen Syntax
     - - = Ab- oder Aufschlag ohne Saitenberührung
     - A = Abschlag (von tiefen zu hohen Saiten)
     - V = Aufschlag (von hohen zu tiefen Saiten)
+
 Takte werden durch Zeilenumbruch getrennt.
 
     {GuitarNotes|legend|<type>}
